@@ -12,7 +12,7 @@ I am a computer science Graduate from Misr International University (MIU), passi
 
 
 
-Check out my [Portfolio!👨‍💻](https://arsany-portfolio.vercel.app/)
+**Check out my [Portfolio!👨‍💻](https://arsany-portfolio.vercel.app/)**
 
 
 
